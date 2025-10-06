@@ -1,0 +1,44 @@
+body {
+    padding: 20px;
+    background-color: rgb(18, 21, 56);
+    color: white;
+    font-family: "Outfit", sans-serif;
+}
+
+.container {
+    width: 400px;
+    margin: auto;
+    border: 2px solid whitesmoke;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px white;
+    height: 400px;
+}
+
+span {
+    color: rgb(79, 197, 79);
+}
+
+#btn-generate {
+    background-color: rgb(79, 197, 79);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 10px;
+    margin-bottom: 20px
+}
+#btn-generate:hover{
+    transform: scale(1.1);
+}
+
+
+.password-display {
+    color: rgb(79, 197, 79);
+    background-color: rgb(28, 33, 85);
+    padding: 10px 20px;
+    border-radius: 5px;
+
+}
+.password-display:hover{
+    transform: scale(1.1);
+}
